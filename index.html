@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Lore: A Victorian Text Analysis</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/d3-cloud@1.2.7/build/d3.layout.cloud.min.js"></script>
+    <style>
+        /* Victorian-inspired styling */
+        :root {
+            --victorian-burgundy: #6b2525;
+            --victorian-gold: #d4af37;
+            --victorian-cream: #f5f5dc;
+            --victorian-dark: #2c1810;
+            --victorian-green: #3d5941;
+            --victorian-border: #8b7355;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Garamond', 'Georgia', serif;
+            background-color: var(--victorian-cream);
+            color: var(--victorian-dark);
+            line-height: 1.8;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, var(--victorian-burgundy), var(--victorian-green));
+            color: var(--victorian-cream);
+            border: 4px double var(--victorian-gold);
+            margin-bottom: 30px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+        }
+
+        .header h1 {
+            font-size: 3em;
+            font-weight: normal;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            margin-bottom: 10px;
+        }
+
+        .header .subtitle {
+            font-size: 1.2em;
+            font-style: italic;
+            letter-spacing: 2px;
+            color: var(--victorian-gold);
+        }
+
+        .ornamental-divider {
+            text-align: center;
+            margin: 30px 0;
+            font-size: 1.5em;
+            color: var(--victorian-burgundy);
+            letter-spacing: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border: 3px solid var(--victorian-border);
+            box-shadow: 0 0 30px rgba(0,0,0,0.2);
+        }
+
+        .tab-container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+            border-bottom: 3px solid var(--victorian-burgundy);
+            padding-bottom: 10px;
+        }
+
+        .tab {
+            padding: 12px 30px;
+            background: var(--victorian-cream);
+            border: 2px solid var(--victorian-burgundy);
+            cursor: pointer;
+            font-size: 1.1em;
+            transition: all 0.3s;
+            font-family: 'Garamond', serif;
+        }
+
+        .tab:hover {
+            background: var(--victorian-burgundy);
+            color: var(--victorian-cream);
+        }
+
+        .tab.active {
+            background: var(--victorian-burgundy);
+            color: var(--victorian-gold);
+            font-weight: bold;
+        }
+
+        .content-section {
+            display: none;
+            animation: fadeIn 0.5s;
+        }
+
+        .content-section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .text-selector {
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .text-selector select {
+            padding: 10px 20px;
+            font-size: 1.1em;
+            font-family: 'Garamond', serif;
+            border: 2px solid var(--victorian-burgundy);
+            background: var(--victorian-cream);
+            cursor: pointer;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .stat-card {
+            background: var(--victorian-cream);
+            padding: 25px;
+            border: 2px solid var(--victorian-burgundy);
+            box-shadow: 4px 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .stat-card h3 {
+            color: var(--victorian-burgundy);
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            border-bottom: 1px solid var(--victorian-gold);
+            padding-bottom: 10px;
+        }
+
+        .stat-value {
+            font-size: 2.5em;
+            color: var(--victorian-green);
+            font-weight: bold;
+        }
+
+        .stat-label {
+            font-size: 1em;
+            color: var(--victorian-dark);
+            font-style: italic;
+        }
+
+        #wordCloud, #cooccurrenceCloud, #flowerCloud {
+            width: 100%;
+            height: 600px;
+            border: 2px solid var(--victorian-burgundy);
+            background: white;
+            margin: 20px 0;
+        }
+
+        .chart-title {
+            text-align: center;
+            font-size: 1.8em;
+            color: var(--victorian-burgundy);
+            margin: 30px 0 15px 0;
+            font-weight: normal;
+        }
+
+        .search-container {
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .search-container input {
+            width: 60%;
+            padding: 12px;
+            font-size: 1.1em;
+            border: 2px solid var(--victorian-burgundy);
+            font-family: 'Garamond', serif;
+        }
+
+        .text-display {
+            background: white;
+            padding: 30px;
+            border: 3px double var(--victorian-border);
+            margin: 20px 0;
+            max-height: 600px;
+            overflow-y: auto;
+            font-size: 1.1em;
+            line-height: 1.8;
+        }
+
+        .text-display .highlight {
+            background-color: var(--victorian-gold);
+            padding: 2px 4px;
+            font-weight: bold;
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+        }
+
+        .comparison-table th,
+        .comparison-table td {
+            padding: 15px;
+            border: 2px solid var(--victorian-burgundy);
+            text-align: left;
+        }
+
+        .comparison-table th {
+            background: var(--victorian-burgundy);
+            color: var(--victorian-cream);
+            font-weight: normal;
+            font-size: 1.2em;
+        }
+
+        .comparison-table tr:nth-child(even) {
+            background: var(--victorian-cream);
+        }
+
+        .flower-list {
+            columns: 3;
+            column-gap: 30px;
+            margin: 20px 0;
+        }
+
+        .flower-item {
+            break-inside: avoid;
+            padding: 10px;
+            margin-bottom: 10px;
+            background: var(--victorian-cream);
+            border-left: 3px solid var(--victorian-green);
+        }
+
+        .flower-name {
+            font-weight: bold;
+            color: var(--victorian-burgundy);
+            text-transform: capitalize;
+        }
+
+        .flower-count {
+            color: var(--victorian-green);
+            font-style: italic;
+        }
+
+        .sentiment-bar {
+            height: 30px;
+            background: linear-gradient(to right, #c73e1d 0%, #f0e68c 50%, #6b8e23 100%);
+            border: 2px solid var(--victorian-dark);
+            position: relative;
+            margin: 20px 0;
+        }
+
+        .sentiment-marker {
+            position: absolute;
+            width: 4px;
+            height: 100%;
+            background: var(--victorian-dark);
+            top: 0;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 50px;
+            font-size: 1.5em;
+            color: var(--victorian-burgundy);
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .flower-list {
+                columns: 1;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>☙ Plant Lore ❧</h1>
+        <div class="subtitle">A Victorian Text Analysis of Botanical Folklore</div>
+    </div>
+
+    <div class="container">
+        <div class="tab-container">
+            <div class="tab active" data-tab="overview">Overview</div>
+            <div class="tab" data-tab="flowers">Flower Analysis</div>
+            <div class="tab" data-tab="witches">Witches & Women</div>
+            <div class="tab" data-tab="sentiment">Sentiment</div>
+            <div class="tab" data-tab="text">Search Text</div>
+            <div class="tab" data-tab="comparison">Comparison</div>
+        </div>
+
+        <div class="text-selector">
+            <select id="textSelect">
+                <option value="0">Plant Lore, Legends, and Lyrics</option>
+                <option value="1">The Plant-Lore & Garden-Craft of Shakespeare</option>
+            </select>
+        </div>
+
+        <!-- Overview Tab -->
+        <div id="overview" class="content-section active">
+            <h2 class="chart-title">General Statistics</h2>
+            <div class="stats-grid" id="overviewStats"></div>
+
+            <h2 class="chart-title">Word Frequency Cloud</h2>
+            <svg id="wordCloud"></svg>
+        </div>
+
+        <!-- Flowers Tab -->
+        <div id="flowers" class="content-section">
+            <h2 class="chart-title">Flower Mentions</h2>
+            <div class="stats-grid" id="flowerStats"></div>
+
+            <h2 class="chart-title">Flower Word Cloud</h2>
+            <svg id="flowerCloud"></svg>
+
+            <h2 class="chart-title">All Flowers Mentioned</h2>
+            <div class="flower-list" id="flowerList"></div>
+        </div>
+
+        <!-- Witches & Women Tab -->
+        <div id="witches" class="content-section">
+            <h2 class="chart-title">Words Associated with Witches & Women</h2>
+            <p style="text-align: center; font-style: italic; margin-bottom: 20px;">
+                Words appearing within 50 words of mentions of witches, enchantresses, or women
+            </p>
+            <svg id="cooccurrenceCloud"></svg>
+
+            <h2 class="chart-title">Top Co-occurring Words</h2>
+            <div id="cooccurrenceList" class="flower-list"></div>
+        </div>
+
+        <!-- Sentiment Tab -->
+        <div id="sentiment" class="content-section">
+            <h2 class="chart-title">Sentiment Analysis (VADER)</h2>
+            <div class="stats-grid" id="sentimentStats"></div>
+
+            <h2 class="chart-title">Overall Sentiment</h2>
+            <div class="sentiment-bar">
+                <div class="sentiment-marker" id="sentimentMarker"></div>
+            </div>
+            <p style="text-align: center; font-style: italic;">
+                ← Negative &nbsp;&nbsp;&nbsp; Neutral &nbsp;&nbsp;&nbsp; Positive →
+            </p>
+        </div>
+
+        <!-- Text Search Tab -->
+        <div id="text" class="content-section">
+            <h2 class="chart-title">Search the Texts</h2>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Enter search term...">
+            </div>
+            <div class="text-display" id="textDisplay">
+                <p><em>Enter a search term to view matching excerpts...</em></p>
+            </div>
+        </div>
+
+        <!-- Comparison Tab -->
+        <div id="comparison" class="content-section">
+            <h2 class="chart-title">Comparative Analysis</h2>
+            <table class="comparison-table" id="comparisonTable">
+                <tr>
+                    <th>Metric</th>
+                    <th>Plant Lore, Legends, and Lyrics</th>
+                    <th>Plant-Lore & Garden-Craft of Shakespeare</th>
+                </tr>
+            </table>
+        </div>
+
+        <div class="ornamental-divider">❦ ❦ ❦</div>
+    </div>
+
+    <script>
+        // Global data storage
+        let analysisData = null;
+        let currentTextIndex = 0;
+
+        // Load analysis data
+        async function loadData() {
+            try {
+                const response = await fetch('analysis_results.json');
+                analysisData = await response.json();
+                initializeInterface();
+            } catch (error) {
+                console.error('Error loading data:', error);
+                document.querySelector('.container').innerHTML =
+                    '<div class="loading">Error loading analysis data. Please run analyze_texts.py first.</div>';
+            }
+        }
+
+        // Initialize the interface
+        function initializeInterface() {
+            setupTabs();
+            setupTextSelector();
+            updateAllVisualizations();
+        }
+
+        // Tab switching
+        function setupTabs() {
+            const tabs = document.querySelectorAll('.tab');
+            const sections = document.querySelectorAll('.content-section');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    sections.forEach(s => s.classList.remove('active'));
+
+                    tab.classList.add('active');
+                    const targetId = tab.dataset.tab;
+                    document.getElementById(targetId).classList.add('active');
+                });
+            });
+        }
+
+        // Text selector
+        function setupTextSelector() {
+            const selector = document.getElementById('textSelect');
+            selector.addEventListener('change', (e) => {
+                currentTextIndex = parseInt(e.target.value);
+                updateAllVisualizations();
+            });
+        }
+
+        // Update all visualizations
+        function updateAllVisualizations() {
+            const texts = Object.keys(analysisData);
+            const currentText = texts[currentTextIndex];
+            const data = analysisData[currentText];
+
+            updateOverview(data);
+            updateFlowerAnalysis(data);
+            updateWitchesAnalysis(data);
+            updateSentimentAnalysis(data);
+            updateComparison();
+            setupSearch(currentText);
+        }
+
+        // Overview section
+        function updateOverview(data) {
+            const statsContainer = document.getElementById('overviewStats');
+            statsContainer.innerHTML = `
+                <div class="stat-card">
+                    <h3>Word Count</h3>
+                    <div class="stat-value">${data.statistics.word_count.toLocaleString()}</div>
+                    <div class="stat-label">total words</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Unique Words</h3>
+                    <div class="stat-value">${data.statistics.unique_words.toLocaleString()}</div>
+                    <div class="stat-label">distinct vocabulary</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Lexical Diversity</h3>
+                    <div class="stat-value">${(data.statistics.lexical_diversity * 100).toFixed(2)}%</div>
+                    <div class="stat-label">vocabulary richness</div>
+                </div>
+            `;
+
+            createWordCloud('wordCloud', data.word_frequencies);
+        }
+
+        // Flower analysis
+        function updateFlowerAnalysis(data) {
+            const statsContainer = document.getElementById('flowerStats');
+            statsContainer.innerHTML = `
+                <div class="stat-card">
+                    <h3>Flower Species</h3>
+                    <div class="stat-value">${data.flower_count}</div>
+                    <div class="stat-label">different flowers mentioned</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Mentions</h3>
+                    <div class="stat-value">${data.total_flower_mentions}</div>
+                    <div class="stat-label">flower references</div>
+                </div>
+            `;
+
+            createWordCloud('flowerCloud', data.flower_mentions, '#3d5941');
+
+            // Create flower list
+            const flowerList = document.getElementById('flowerList');
+            flowerList.innerHTML = Object.entries(data.flower_mentions)
+                .map(([flower, count]) => `
+                    <div class="flower-item">
+                        <span class="flower-name">${flower}</span>:
+                        <span class="flower-count">${count} mentions</span>
+                    </div>
+                `).join('');
+        }
+
+        // Witches & women analysis
+        function updateWitchesAnalysis(data) {
+            createWordCloud('cooccurrenceCloud', data.witch_women_cooccurrences, '#6b2525');
+
+            const cooccurrenceList = document.getElementById('cooccurrenceList');
+            cooccurrenceList.innerHTML = Object.entries(data.witch_women_cooccurrences)
+                .slice(0, 30)
+                .map(([word, count]) => `
+                    <div class="flower-item">
+                        <span class="flower-name">${word}</span>:
+                        <span class="flower-count">${count} occurrences</span>
+                    </div>
+                `).join('');
+        }
+
+        // Sentiment analysis
+        function updateSentimentAnalysis(data) {
+            const sentiment = data.sentiment.average_scores;
+
+            const statsContainer = document.getElementById('sentimentStats');
+            statsContainer.innerHTML = `
+                <div class="stat-card">
+                    <h3>Positive</h3>
+                    <div class="stat-value">${(sentiment.positive * 100).toFixed(1)}%</div>
+                    <div class="stat-label">positive sentiment</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Negative</h3>
+                    <div class="stat-value">${(sentiment.negative * 100).toFixed(1)}%</div>
+                    <div class="stat-label">negative sentiment</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Neutral</h3>
+                    <div class="stat-value">${(sentiment.neutral * 100).toFixed(1)}%</div>
+                    <div class="stat-label">neutral sentiment</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Compound Score</h3>
+                    <div class="stat-value">${sentiment.compound.toFixed(3)}</div>
+                    <div class="stat-label">overall sentiment (-1 to +1)</div>
+                </div>
+            `;
+
+            // Update sentiment marker (compound ranges from -1 to 1)
+            const markerPosition = ((sentiment.compound + 1) / 2) * 100;
+            document.getElementById('sentimentMarker').style.left = `${markerPosition}%`;
+        }
+
+        // Comparison table
+        function updateComparison() {
+            const texts = Object.keys(analysisData);
+            const text1 = analysisData[texts[0]];
+            const text2 = analysisData[texts[1]];
+
+            const comparisonData = [
+                ['Word Count', text1.statistics.word_count.toLocaleString(), text2.statistics.word_count.toLocaleString()],
+                ['Unique Words', text1.statistics.unique_words.toLocaleString(), text2.statistics.unique_words.toLocaleString()],
+                ['Lexical Diversity', `${(text1.statistics.lexical_diversity * 100).toFixed(2)}%`, `${(text2.statistics.lexical_diversity * 100).toFixed(2)}%`],
+                ['Flower Species', text1.flower_count, text2.flower_count],
+                ['Total Flower Mentions', text1.total_flower_mentions, text2.total_flower_mentions],
+                ['Positive Sentiment', `${(text1.sentiment.average_scores.positive * 100).toFixed(1)}%`, `${(text2.sentiment.average_scores.positive * 100).toFixed(1)}%`],
+                ['Negative Sentiment', `${(text1.sentiment.average_scores.negative * 100).toFixed(1)}%`, `${(text2.sentiment.average_scores.negative * 100).toFixed(1)}%`],
+                ['Compound Sentiment', text1.sentiment.average_scores.compound.toFixed(3), text2.sentiment.average_scores.compound.toFixed(3)]
+            ];
+
+            const table = document.getElementById('comparisonTable');
+            // Keep header row, add data rows
+            const rows = table.querySelectorAll('tr:not(:first-child)');
+            rows.forEach(row => row.remove());
+
+            comparisonData.forEach(([metric, val1, val2]) => {
+                const row = table.insertRow();
+                row.innerHTML = `<td><strong>${metric}</strong></td><td>${val1}</td><td>${val2}</td>`;
+            });
+        }
+
+        // Search functionality
+        function setupSearch(currentText) {
+            const searchInput = document.getElementById('searchInput');
+            const textDisplay = document.getElementById('textDisplay');
+            const data = analysisData[currentText];
+
+            searchInput.addEventListener('input', (e) => {
+                const searchTerm = e.target.value.toLowerCase();
+                if (searchTerm.length < 2) {
+                    textDisplay.innerHTML = '<p><em>Enter at least 2 characters to search...</em></p>';
+                    return;
+                }
+
+                // Search in clean text
+                const text = data.clean_text;
+                const sentences = text.split(/[.!?]+/);
+                const matches = sentences.filter(s =>
+                    s.toLowerCase().includes(searchTerm)
+                ).slice(0, 10);
+
+                if (matches.length === 0) {
+                    textDisplay.innerHTML = '<p><em>No matches found.</em></p>';
+                } else {
+                    const highlighted = matches.map(match => {
+                        const regex = new RegExp(`(${searchTerm})`, 'gi');
+                        return match.replace(regex, '<span class="highlight">$1</span>');
+                    }).join('</p><p style="margin: 20px 0; padding: 15px; border-left: 3px solid var(--victorian-green);">');
+
+                    textDisplay.innerHTML = `<p style="margin: 20px 0; padding: 15px; border-left: 3px solid var(--victorian-green);">${highlighted}</p>`;
+                }
+            });
+        }
+
+        // Create word cloud using D3
+        function createWordCloud(elementId, wordData, color = '#3d5941') {
+            const element = document.getElementById(elementId);
+            element.innerHTML = '';
+
+            const width = element.clientWidth || 800;
+            const height = 600;
+
+            const words = Object.entries(wordData).map(([word, count]) => ({
+                text: word,
+                size: count
+            }));
+
+            // Scale font sizes
+            const maxCount = Math.max(...words.map(w => w.size));
+            const minCount = Math.min(...words.map(w => w.size));
+            const fontScale = d3.scaleLog()
+                .domain([minCount, maxCount])
+                .range([12, 80]);
+
+            const colorScale = d3.scaleOrdinal()
+                .domain(['a', 'b', 'c', 'd', 'e'])
+                .range([color, '#6b2525', '#3d5941', '#8b7355', '#d4af37']);
+
+            const layout = d3.layout.cloud()
+                .size([width, height])
+                .words(words.map(d => ({ ...d, size: fontScale(d.size) })))
+                .padding(5)
+                .rotate(() => (~~(Math.random() * 3) - 1) * 30)
+                .font('Garamond')
+                .fontSize(d => d.size)
+                .on('end', draw);
+
+            layout.start();
+
+            function draw(words) {
+                const svg = d3.select(`#${elementId}`)
+                    .attr('width', width)
+                    .attr('height', height)
+                    .append('g')
+                    .attr('transform', `translate(${width/2},${height/2})`);
+
+                svg.selectAll('text')
+                    .data(words)
+                    .enter().append('text')
+                    .style('font-size', d => d.size + 'px')
+                    .style('font-family', 'Garamond')
+                    .style('fill', (d, i) => colorScale(i % 5))
+                    .attr('text-anchor', 'middle')
+                    .attr('transform', d => `translate(${d.x},${d.y})rotate(${d.rotate})`)
+                    .text(d => d.text)
+                    .style('opacity', 0)
+                    .transition()
+                    .duration(1000)
+                    .style('opacity', 1);
+            }
+        }
+
+        // Initialize on load
+        loadData();
+    </script>
+</body>
+</html>

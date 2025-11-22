@@ -1,0 +1,9 @@
+# Plant Lore Text Analysis Dependencies
+
+# Natural Language Processing
+nltk==3.9.1
+vaderSentiment==3.3.2
+
+# Data handling
+pandas==2.2.3
+numpy==2.1.3
