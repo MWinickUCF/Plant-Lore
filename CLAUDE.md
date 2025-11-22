@@ -46,15 +46,32 @@ python analyze_texts.py
 ```
 
 ### Viewing Results
-```bash
-# Open index.html in a browser to view the interactive visualization
-# (Requires analysis_results.json to exist)
 
-# On most systems:
+The web interface requires the HTML and JSON files to be served together. There are several ways to view it:
+
+**Option 1: View Locally (Recommended)**
+```bash
+# Clone the repository
+git clone https://github.com/MWinickUCF/Plant-Lore.git
+cd Plant-Lore
+
+# Open index.html in a browser
 open index.html           # macOS
 xdg-open index.html      # Linux
 start index.html         # Windows
 ```
+
+**Option 2: GitHub Pages**
+If GitHub Pages is enabled for this repository, the interface will be available at:
+`https://MWinickUCF.github.io/Plant-Lore/`
+
+**Option 3: HTML Preview Service**
+Use a service like htmlpreview to view directly from GitHub:
+`https://htmlpreview.github.io/?https://github.com/MWinickUCF/Plant-Lore/blob/claude/init-project-01QXvffgUcW3szMbvgQFKHjx/index.html`
+
+(Update the branch name in the URL to match your current branch)
+
+**Note**: Clicking on `index.html` in the GitHub web interface will only show the source code, not the rendered page. You must use one of the methods above to view the interactive visualization.
 
 ## Architecture
 
