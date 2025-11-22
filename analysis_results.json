@@ -1,0 +1,1758 @@
+{
+  "Plant Lore, Legends, and Lyrics": {
+    "title": "Plant Lore, Legends, and Lyrics",
+    "statistics": {
+      "word_count": 353498,
+      "unique_words": 18516,
+      "lexical_diversity": 0.0524
+    },
+    "sentiment": {
+      "average_scores": {
+        "positive": 0.083322147651007,
+        "negative": 0.0473256276410639,
+        "neutral": 0.8693502361421805,
+        "compound": 0.13173881431767304
+      },
+      "sentence_count": 8046,
+      "sentiment_distribution": [
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.16,
+          "neu": 0.84,
+          "pos": 0.0,
+          "compound": -0.2732
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.92,
+          "pos": 0.08,
+          "compound": 0.4019
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.935,
+          "pos": 0.065,
+          "compound": 0.7003
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.841,
+          "pos": 0.159,
+          "compound": 0.8481
+        },
+        {
+          "neg": 0.042,
+          "neu": 0.877,
+          "pos": 0.08,
+          "compound": 0.6369
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.929,
+          "pos": 0.071,
+          "compound": 0.4404
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.02,
+          "neu": 0.952,
+          "pos": 0.028,
+          "compound": 0.1779
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.864,
+          "pos": 0.136,
+          "compound": 0.6249
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.947,
+          "pos": 0.053,
+          "compound": 0.25
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.656,
+          "pos": 0.344,
+          "compound": 0.6369
+        },
+        {
+          "neg": 0.058,
+          "neu": 0.798,
+          "pos": 0.144,
+          "compound": 0.9022
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.876,
+          "pos": 0.124,
+          "compound": 0.8689
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.028,
+          "neu": 0.85,
+          "pos": 0.122,
+          "compound": 0.8225
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.944,
+          "pos": 0.056,
+          "compound": 0.802
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.977,
+          "pos": 0.023,
+          "compound": 0.2732
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.595,
+          "neu": 0.405,
+          "pos": 0.0,
+          "compound": -0.6597
+        },
+        {
+          "neg": 0.141,
+          "neu": 0.859,
+          "pos": 0.0,
+          "compound": -0.9705
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.112,
+          "neu": 0.855,
+          "pos": 0.033,
+          "compound": -0.7003
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.048,
+          "neu": 0.783,
+          "pos": 0.169,
+          "compound": 0.9661
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.541,
+          "pos": 0.459,
+          "compound": 0.5267
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.017,
+          "neu": 0.94,
+          "pos": 0.043,
+          "compound": 0.5106
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.961,
+          "pos": 0.039,
+          "compound": 0.3612
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.912,
+          "pos": 0.088,
+          "compound": 0.6908
+        },
+        {
+          "neg": 0.714,
+          "neu": 0.286,
+          "pos": 0.0,
+          "compound": -0.3612
+        },
+        {
+          "neg": 0.149,
+          "neu": 0.823,
+          "pos": 0.028,
+          "compound": -0.8885
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.097,
+          "neu": 0.812,
+          "pos": 0.092,
+          "compound": -0.4019
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.043,
+          "neu": 0.862,
+          "pos": 0.095,
+          "compound": 0.4633
+        },
+        {
+          "neg": 0.029,
+          "neu": 0.818,
+          "pos": 0.153,
+          "compound": 0.8968
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.864,
+          "pos": 0.136,
+          "compound": 0.8442
+        },
+        {
+          "neg": 0.146,
+          "neu": 0.787,
+          "pos": 0.067,
+          "compound": -0.4215
+        }
+      ]
+    },
+    "flower_mentions": {
+      "rose": 206,
+      "roses": 135,
+      "lily": 76,
+      "violet": 72,
+      "rue": 54,
+      "daisy": 51,
+      "thistle": 51,
+      "clover": 44,
+      "lilies": 41,
+      "marigold": 33,
+      "violets": 32,
+      "poppy": 31,
+      "hellebore": 31,
+      "jasmine": 30,
+      "anemone": 29,
+      "iris": 28,
+      "hyacinth": 28,
+      "cowslip": 25,
+      "crocus": 25,
+      "yarrow": 23,
+      "mallow": 22,
+      "ranunculus": 22,
+      "tulip": 21,
+      "asphodel": 21,
+      "peony": 20,
+      "sunflower": 20,
+      "foxglove": 19,
+      "primrose": 19,
+      "lavender": 19,
+      "honeysuckle": 19,
+      "eglantine": 17,
+      "pansy": 16,
+      "woodbine": 14,
+      "poppies": 13,
+      "snowdrop": 13,
+      "harebell": 13,
+      "arum": 12,
+      "tansy": 12,
+      "carnation": 11,
+      "daffodil": 11,
+      "periwinkle": 11,
+      "thistles": 11,
+      "daisies": 10,
+      "chrysanthemum": 9,
+      "larkspur": 9,
+      "nasturtium": 9,
+      "aster": 9,
+      "primroses": 8,
+      "geranium": 8,
+      "dahlia": 8
+    },
+    "flower_count": 50,
+    "total_flower_mentions": 1471,
+    "witch_women_cooccurrences": {
+      "called": 307,
+      "plant": 305,
+      "plants": 303,
+      "one": 299,
+      "tree": 286,
+      "name": 285,
+      "flowers": 278,
+      "flower": 238,
+      "day": 218,
+      "virgin": 214,
+      "also": 208,
+      "herb": 187,
+      "according": 182,
+      "old": 172,
+      "young": 170,
+      "john": 163,
+      "love": 147,
+      "used": 142,
+      "time": 142,
+      "upon": 141,
+      "king": 139,
+      "fruit": 135,
+      "certain": 131,
+      "first": 130,
+      "see": 127,
+      "would": 122,
+      "goddess": 117,
+      "white": 115,
+      "says": 113,
+      "night": 109,
+      "sacred": 107,
+      "thus": 107,
+      "man": 104,
+      "found": 104,
+      "times": 103,
+      "legend": 103,
+      "husband": 102,
+      "leaves": 102,
+      "rose": 101,
+      "evil": 101,
+      "held": 101,
+      "considered": 98,
+      "earth": 97,
+      "became": 96,
+      "trees": 95,
+      "among": 94,
+      "said": 93,
+      "given": 93,
+      "supposed": 92,
+      "known": 92,
+      "ancient": 91,
+      "moon": 91,
+      "whose": 91,
+      "three": 91,
+      "every": 88,
+      "place": 88,
+      "dedicated": 87,
+      "great": 86,
+      "herbs": 85,
+      "placed": 84,
+      "myrtle": 84,
+      "many": 83,
+      "made": 83,
+      "dream": 82,
+      "account": 81,
+      "long": 81,
+      "tradition": 79,
+      "corn": 79,
+      "employed": 78,
+      "away": 78,
+      "little": 78,
+      "children": 78,
+      "spells": 76,
+      "two": 76,
+      "tells": 76,
+      "england": 76,
+      "may": 75,
+      "god": 75,
+      "hand": 75,
+      "water": 74,
+      "custom": 74,
+      "death": 73,
+      "garden": 72,
+      "good": 72,
+      "still": 72,
+      "means": 72,
+      "sun": 70,
+      "like": 70,
+      "another": 70,
+      "root": 69,
+      "queen": 69,
+      "ancients": 68,
+      "greeks": 68,
+      "roses": 68,
+      "people": 67,
+      "wood": 66,
+      "named": 66,
+      "regarded": 66,
+      "order": 66,
+      "men": 65
+    },
+    "word_frequencies": {
+      "tree": 978,
+      "plant": 790,
+      "one": 761,
+      "called": 701,
+      "name": 615,
+      "flowers": 589,
+      "flower": 491,
+      "old": 491,
+      "plants": 465,
+      "also": 457,
+      "day": 425,
+      "trees": 402,
+      "upon": 392,
+      "leaves": 378,
+      "sacred": 375,
+      "according": 350,
+      "time": 347,
+      "herb": 331,
+      "made": 319,
+      "first": 317,
+      "says": 315,
+      "fruit": 284,
+      "used": 284,
+      "may": 277,
+      "found": 268,
+      "god": 264,
+      "many": 261,
+      "said": 261,
+      "among": 257,
+      "great": 256,
+      "see": 255,
+      "certain": 254,
+      "known": 253,
+      "would": 249,
+      "man": 249,
+      "love": 243,
+      "thus": 238,
+      "like": 236,
+      "given": 232,
+      "king": 227,
+      "good": 227,
+      "white": 219,
+      "considered": 218,
+      "still": 210,
+      "held": 210,
+      "branches": 209,
+      "ancient": 209,
+      "root": 209,
+      "tells": 209,
+      "water": 208,
+      "three": 207,
+      "every": 206,
+      "young": 204,
+      "moon": 199,
+      "legend": 199,
+      "wood": 197,
+      "rose": 196,
+      "place": 193,
+      "john": 190,
+      "account": 189,
+      "death": 188,
+      "two": 187,
+      "long": 185,
+      "supposed": 181,
+      "sun": 180,
+      "tradition": 179,
+      "times": 178,
+      "earth": 178,
+      "whose": 177,
+      "people": 177,
+      "however": 177,
+      "oak": 176,
+      "england": 174,
+      "gerarde": 173,
+      "became": 171,
+      "night": 169,
+      "away": 168,
+      "life": 166,
+      "little": 166,
+      "well": 165,
+      "country": 165,
+      "witches": 164,
+      "belief": 162,
+      "thought": 156,
+      "virgin": 155,
+      "placed": 153,
+      "men": 152,
+      "another": 152,
+      "regarded": 151,
+      "use": 149,
+      "cross": 148,
+      "holy": 148,
+      "head": 146,
+      "form": 146,
+      "employed": 146,
+      "cut": 146,
+      "must": 146,
+      "english": 145,
+      "dream": 145,
+      "custom": 143
+    },
+    "clean_text": "[Illustration: The Garden of Eden\n\n_from John Parkinson\u2019s \u201cParadisi in Sole Paradisus Terrestris.\u201d\n\n1656_]\n\n\n\n\n  PLANT LORE,\n  LEGENDS, and LYRICS.\n\n  _EMBRACING THE_\n\n  Myths, Traditions, Superstitions, and\n  Folk-Lore of the Plant Kingdom.\n\n  _BY_\n  RICHARD FOLKARD, JUN.\n\n\n  LONDON:\n  Sampson Low, Marston, Searle, and Rivington,\n  Crown Buildings, 188, Fleet Street.\n\n  1884.\n\n  [_All Rights Reserved._]\n\n\n\n\n  PRINTED BY R. FOLKARD AND SON,\n  22, DEVONSHIRE STREET, QUEEN SQUARE, BLOOMSBURY,\n  LONDON, W.C.\n\n\n\n\nPREFACE.\n\n\nHaving, some few years ago, been associated in the conduct of a\njournal devoted to horticulture, I amassed for literary purposes\nmuch of the material made use of in the present volume. Upon the\ndiscontinuance of the journal, I resolved to classify and arrange the\nplant lore thus accumulated, with a view to its subsequent publication,\nand I have since been enabled to enrich the collection with much\nContinental and Indian lore (which I believe is quite unknown to the\ngreat majority of English readers) from the vast store to be found in\nSignor De Gubernatis\u2019 volumes on plant tradition, a French edition of\nwhich appeared two years ago, under the title of _La Mythologie des\nPlantes_. To render the present work comprehensive and at the same\ntime easy of reference, I have divided the volume into two sections,\nthe first of which is, in point of fact, a digest of the second; and\nI have endeavoured to enhance its interest by introducing some few\nreproductions of curious illustrations pertaining to the subjects\ntreated of. Whilst preferring no claim for anything beyond the exercise\nof considerable industry, I would state that great care and attention\nhas been paid to the revision of the work, and that as I am both author\nand printer of my book, I am debarred in that dual capacity from even\npalliating my mistakes by describing them as \u201cerrors of the press.\u201d In\ntendering my acknowledgments to Prof. De Gubernatis and other authors\nI have consulted on the various branches of my subject, I would draw\nattention to the annexed list of the principal works to which reference\nis made in these pages.\n\nRICHARD FOLKARD, Jun.\n\nCricklewood, _August, 1884_.\n\n\n\n\nPrincipal Works Referred to.\n\n\n_Adams, H. C._ \u2018Flowers; their Moral, Language, and Poetry.\u2019\n\n_Albertus Magnus._ _De Mirabilibus Mundi._\n\n_Aldrovandus._ _Ornithologia._\n\n_Bacon, Lord._ \u2018_Sylva Sylvarum_,\u2019 and \u2018Essay on Gardens.\u2019\n\n_Bauhin, C._ _De plantis a divis sanctisve nomen habentibus_ (1591).\n\n_Brand, J._ \u2018Popular Antiquities.\u2019\n\n_Bright, H. A._ \u2018A Year in a Lancashire Garden.\u2019\n\n_Campbell, J. F._ \u2018Tales of the Western Highlands.\u2019\n\n\u2018Choice Notes from _Notes and Queries_.\u2019\n\n_Coles, W._ \u2018Adam in Eden\u2019 (1657); and \u2018The Art of Simpling\u2019 (1656).\n\n\u2018The Compleat English Gardener\u2019 (1683).\n\n\u2018The Countryman\u2019s Recreation\u2019 (1640).\n\n_Croker, T. C._ \u2018Fairy Legends of the South of Ireland.\u2019\n\n_Culpeper, N._ \u2018British Herbal.\u2019\n\n_Cutts, Rev. E._ \u2018Decoration of Churches.\u2019\n\n_Darwin, E._ \u2018The Botanic Garden\u2019: a Poem.\n\n_Dasent, Sir G. W._ \u2018Popular Tales from the Norse.\u2019\n\n_Daubeny, C._ \u2018Trees and Shrubs of the Ancients.\u2019\n\n_Day, Rev. Lal Behari._ \u2018Folk-Tales of Bengal.\u2019\n\n_De Gubernatis, A._ _La Mythologie des Plantes; ou les L\u00e9gendes du\nR\u00e8gne V\u00e9g\u00e9tal._\n\n_Dixon, W. G._ \u2018The Land of the Morning: Japan.\u2019\n\n\u2018The Dutch Gardener\u2019 (1703).\n\n_Dyer, Rev. T. F._ \u2018English Folk-lore.\u2019\n\n_Ennemoser, J._ \u2018History of Magic.\u2019\n\n_Evelyn, J._ \u2018_Sylva_: a Discourse of Forest Trees\u2019 (1662); \u2018The French\nGardener\u2019 (1658); and \u2018_Kalendarium Hortense_\u2019 (1664).\n\n\u2018The Expert Gardener\u2019 (1640).\n\n\u2018The Fairy Family.\u2019\n\n_Farrer, J. A._ \u2018The Names of Flowers\u2019 (In \u2018Cornhill Magazine,\u2019 Vol.\nXLV.).\n\n_Fitzherbarde, Sir Anthony._ \u2018Boke of Husbandry\u2019 (1523).\n\n_Fleetwood, Bishop._ \u2018Curiosities of Nature and Art in Husbandry and\nGardening\u2019 (1707).\n\n\u2018Flower Lore\u2019 (M\u2019Caw & Co., Belfast).\n\n_Gerarde, J._ \u2018The Herbal; or, General Historie of Plantes.\u2019 Edited by\nJohnson (1633).\n\n_Grimm, J._ \u2018Teutonic Mythology\u2019 (Translated by Stallybrass.)\n\n_Henderson, W._ \u2018Folk-lore of the Northern Counties.\u2019\n\n_Hunt, R._ \u2018Popular Romances of the West of England.\u2019\n\n_Ingram, J._ \u2018_Flora Symbolica_.\u2019\n\n_Jameson, Mrs._ \u2018Sacred and Legendary Art\u2019; \u2018Legends of the Monastic\nOrders\u2019; and \u2018Legends of the Madonna.\u2019\n\n_Karr, Alphonse._ \u2018A Tour Round my Garden.\u2019\n\n_Kelly, W. K._ \u2018Curiosities of Indo-European Tradition and Folk-lore.\u2019\n\n_Kent, Miss._ \u2018_Flora Domestica_,\u2019 and \u2018Sylvan Sketches.\u2019\n\n_King, R. J._ \u2018Sketches and Studies.\u2019\n\n_Kircherus._ _De Luce et Umbra, Ars Magnetica, &c._\n\n\u2018The Language of Flowers\u2019 (Saunders and Otley).\n\n_Liger, Louis._ \u2018The Retired Gardener\u2019 (1717).\n\n_Loudon, J. C._ \u2018Encyclop\u00e6dia of Gardening.\u2019\n\n_Loudon, Mrs._ \u2018Companion to the Flower Garden.\u2019\n\n_Macer Floridus._ _De Viribus Herbarum_ (1527).\n\n_Mallet, M._ \u2018Northern Antiquities.\u2019\n\n_Mannhardt, Prof._ _Baumkultus der Germanen_; _Germanische Mythen_; and\n_Wald- und Feld-Kulte_.\n\n_Marmier, X._ _L\u00e9gendes des Plantes._\n\n_Marshall, S._ \u2018Plant Symbolism\u2019 (In \u2018Natural History Notes,\u2019 Vol. II.).\n\n_Martyn, Thos._ \u2018Miller\u2019s Gardener\u2019s and Botanist\u2019s Dictionary.\u2019\n\n_Matthiolus._ _De Plantis_ (1585).\n\n_Maundevile, Sir John._ \u2018Voiage and Travaile\u2019 (Edit. 1725).\n\n_Mentzelius, C._ _Index Nominum Plantarum Multilinguis_ (1682).\n\n_Moore, T._ \u2018Lalla Rookh.\u2019\n\n_M\u00fcller, Max._ \u2018Selected Essays.\u2019\n\n_Murray, E. C. G._ \u2018Songs and Legends of Roumania.\u2019\n\n_Newton, W._ \u2018Display of Heraldry.\u2019\n\n_Nork._ _Mythologie der Volkssagen._\n\n_Oldenburg, Dr. H._ \u2018Buddha: his Life, Doctrine, and Order.\u2019\n\n_Parkinson, J._ \u2018_Paradisi in Sole: Paradisus Terrestris_\u2019 (1656).\n\n_Paxton, Sir Joseph._ \u2018Botanical Dictionary.\u2019\n\n_Percival, Rev. P._ \u2018The Land of the Veda.\u2019\n\n_Phillips, J._ \u2018_Flora Historical._\u2019\n\n_Pirie, M._ \u2018Flowers, Grasses, and Shrubs.\u2019\n\n_Plat, Sir Hugh, Knt._ \u2018The Garden of Eden\u2019 (1600).\n\n_Pliny._ \u2018Natural History.\u2019\n\n_Porta, J. B._ _Phytognomica_ (1588).\n\n_Pratt, A._ \u2018Flowering Plants and Ferns of Great Britain.\u2019\n\n_Prior, Dr._ \u2018Popular Names of British Plants.\u2019\n\n_Ralston, W. R._ \u2018Forest and Field Myths\u2019 (In \u2018Contemporary Review,\u2019\nVol. XXXI.).\n\n_Rapin, R._ _De Hortorum Cultura_ (Gardiner\u2019s trans., 1665).\n\n_Rawlinson, Rev. G._ \u2018The Religions of the Ancient World.\u2019\n\n_Reade, W. W._ \u2018The Veil of Isis; or, the Mysteries of the Druids.\u2019\n\n_Rea, J._ \u2018Flora, Ceres, and Pomona\u2019 (1665).\n\n_Rimmel, E._ \u2018The Book of Perfumes.\u2019\n\nThe \u2018Royal and Imperial Dream Book.\u2019\n\n_Sawyer, F. E._ \u2018Sussex Folk-lore and Customs.\u2019\n\n_Shway Yoe._ \u2018The Burman: his Life and Notions.\u2019\n\n_Thorpe, B._ \u2018Yule-tide Stories.\u2019\n\n_Tighe, W._ \u2018The Plants\u2019: a Poem.\n\n_Timbs, J._ \u2018Popular Errors;\u2019 \u2018Curiosities of History;\u2019 and \u2018Things Not\nGenerally Known.\u2019\n\n_Turner, Robert._ \u2018_Botanologia_: The Brittish Physician; or, the\nNature and Vertues of English Plants\u2019 (1687).\n\n_Turner, W._ \u2018The Herball.\u2019\n\n_Tusser, Thomas._ \u2018Five Hundred Points of Husbandry\u2019 (1562).\n\n_White, Rev. Gilbert._ \u2018Natural History of Selborne.\u2019\n\n_Wilkinson, Sir G._ \u2018The Ancient Egyptians.\u2019\n\n_Zahn, J._ _Specul\u00e6 Physico-Mathematico-Historic\u00e6_ (1696).\n\n\n\n\nTABLE OF CONTENTS.\n\n\n_PART THE FIRST._\n\nINTRODUCTION                                                       xiii.\n\nCHAPTER I.\n\n  THE WORLD-TREES OF THE ANCIENTS. -- The Scandinavian Ash --\n  The Hindu World-Tree -- The World-Tree of the Buddhists -- The\n  Iranian World-Tree -- The Assyrian Sacred Tree -- The Mother Tree\n  of the Greeks, Romans, and Teutons                                   1\n\nCHAPTER II.\n\n  THE TREES OF PARADISE AND THE TREE OF ADAM. -- The Terrestrial\n  Paradise -- The Paradise of the Persians, Arabians, Hindus,\n  Scandinavians, and Celts -- The Mosaic Paradise -- Eden and the\n  Walls of its Garden -- The Tree of Life -- The Tree of Knowledge\n  -- The Forbidden Fruit -- Adam\u2019s Departure from Paradise --\n  Seth\u2019s Journey to the Garden of Eden -- The Death of Adam -- The\n  Seeds of the Tree of Life -- Moses and his Rods -- King David and\n  the Rods -- Solomon and the Cedars of Lebanon -- The Tree of Adam\n  and the Tree of the Cross                                            9\n\nCHAPTER III.\n\n  SACRED PLANTS OF THE ANCIENTS. -- The Parsis and the Cypress --\n  The Oak -- Sacred Plants and Trees of the Brahmans and Buddhists\n  -- Plants Revered by the Burmans -- The Cedar, Elm, Ash, Rowan,\n  Baobab, Nipa, Dragon Tree, Zamang, and Moriche Palm -- The\n  Nelumbo or Sacred Bean -- Plants Worshipped by Egyptians -- The\n  Lotus, Henna, and Pomegranate -- Sacred Plants of the Gr\u00e6co-Roman\n  Divinities -- Plants of the Norse Gods                              21\n\nCHAPTER IV.\n\n  FLORAL CEREMONIES, GARLANDS, AND WREATHS. -- The Altars of the\n  Gods -- Flowers, Fragrant Woods, and Aromatics -- Incense --\n  Perfumes -- Ceremonies of the Assyrians, Egyptians, Greeks, and\n  Romans -- The Roman Triumphs -- Festivals of the Terminalia\n  and Floralia -- May-day Customs -- Well-flowering -- Harvest\n  Festivals -- Flowers and Weddings -- Floral Games of Toulouse and\n  Salency -- The Rosi\u00e8re -- Rose Pelting -- Battle of Flowers --\n  Japanese New Year\u2019s Festival -- Wreaths, Chaplets, and Garlands     26\n\nCHAPTER V.\n\n  PLANTS OF THE CHRISTIAN CHURCH. -- The Virgin Mary and her\n  Flowers -- Joseph\u2019s Plants -- The Plants of Bethlehem -- Flora\n  of the Flight into Egypt -- The Herb of the Madonna -- Plants of\n  the Virgin -- The Annunciation, Visitation, and Assumption -- The\n  Rosary -- The Plants of Christmas -- The Garden of Gethsemane\n  -- Plants of the Passion -- The Crown of Thorns -- The Wood of\n  the Cross -- Veronica -- The Plants of Calvary -- The Trees and\n  the Crucifixion -- The Tree of Judas -- Plants of St. John the\n  Baptist -- Plant Divination on St. John\u2019s Eve -- Flowers of\n  the Saints -- The Floral Calendar -- Flowers of the Church\u2019s\n  Festivals -- Decoration of Churches -- Gospel Oaks -- Memorial\n  Trees -- The Glastonbury Thorn -- St. Joseph\u2019s Walnut Tree -- St.\n  Martin\u2019s Yew                                                        40\n\nCHAPTER VI.\n\n  PLANTS OF THE FAIRIES AND NAIADES. -- The Elves and the Oak --\n  Elves of the Forest -- The Elf of the Fir-tree --"
+  },
+  "The Plant-Lore & Garden-Craft of Shakespeare": {
+    "title": "The Plant-Lore & Garden-Craft of Shakespeare",
+    "statistics": {
+      "word_count": 174624,
+      "unique_words": 13255,
+      "lexical_diversity": 0.0759
+    },
+    "sentiment": {
+      "average_scores": {
+        "positive": 0.04818213268213278,
+        "negative": 0.020580280830280857,
+        "neutral": 0.9312372812372792,
+        "compound": 0.08361116198616217
+      },
+      "sentence_count": 9828,
+      "sentiment_distribution": [
+        {
+          "neg": 0.056,
+          "neu": 0.88,
+          "pos": 0.065,
+          "compound": 0.1027
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.827,
+          "pos": 0.173,
+          "compound": 0.3182
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.839,
+          "pos": 0.161,
+          "compound": 0.3182
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.777,
+          "pos": 0.223,
+          "compound": 0.3182
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.647,
+          "pos": 0.353,
+          "compound": 0.5994
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.796,
+          "pos": 0.204,
+          "compound": 0.3182
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.723,
+          "pos": 0.277,
+          "compound": 0.3182
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.092,
+          "neu": 0.719,
+          "pos": 0.19,
+          "compound": 0.3612
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.568,
+          "pos": 0.432,
+          "compound": 0.9287
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.648,
+          "pos": 0.352,
+          "compound": 0.5859
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.808,
+          "pos": 0.192,
+          "compound": 0.7322
+        },
+        {
+          "neg": 0.018,
+          "neu": 0.861,
+          "pos": 0.12,
+          "compound": 0.9067
+        },
+        {
+          "neg": 0.045,
+          "neu": 0.955,
+          "pos": 0.0,
+          "compound": -0.1901
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.648,
+          "pos": 0.352,
+          "compound": 0.8225
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.789,
+          "pos": 0.211,
+          "compound": 0.7096
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.838,
+          "pos": 0.162,
+          "compound": 0.5095
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.773,
+          "pos": 0.227,
+          "compound": 0.6249
+        },
+        {
+          "neg": 0.163,
+          "neu": 0.674,
+          "pos": 0.163,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.656,
+          "pos": 0.344,
+          "compound": 0.6369
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.094,
+          "neu": 0.717,
+          "pos": 0.189,
+          "compound": 0.3612
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.687,
+          "pos": 0.313,
+          "compound": 0.4084
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.846,
+          "pos": 0.154,
+          "compound": 0.4084
+        },
+        {
+          "neg": 0.143,
+          "neu": 0.629,
+          "pos": 0.227,
+          "compound": 0.5267
+        },
+        {
+          "neg": 0.1,
+          "neu": 0.605,
+          "pos": 0.295,
+          "compound": 0.8537
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.892,
+          "pos": 0.108,
+          "compound": 0.6124
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.839,
+          "pos": 0.161,
+          "compound": 0.3182
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.032,
+          "neu": 0.746,
+          "pos": 0.222,
+          "compound": 0.9297
+        },
+        {
+          "neg": 0.06,
+          "neu": 0.82,
+          "pos": 0.12,
+          "compound": 0.4037
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.751,
+          "pos": 0.249,
+          "compound": 0.7882
+        },
+        {
+          "neg": 0.066,
+          "neu": 0.82,
+          "pos": 0.113,
+          "compound": 0.3597
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.784,
+          "pos": 0.216,
+          "compound": 0.765
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.778,
+          "pos": 0.222,
+          "compound": 0.7425
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.891,
+          "pos": 0.109,
+          "compound": 0.8225
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.946,
+          "pos": 0.054,
+          "compound": 0.4404
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.826,
+          "pos": 0.174,
+          "compound": 0.8536
+        },
+        {
+          "neg": 0.052,
+          "neu": 0.813,
+          "pos": 0.135,
+          "compound": 0.5435
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.889,
+          "pos": 0.111,
+          "compound": 0.8462
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.867,
+          "pos": 0.133,
+          "compound": 0.8442
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.743,
+          "pos": 0.257,
+          "compound": 0.8388
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.748,
+          "pos": 0.252,
+          "compound": 0.5719
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.955,
+          "pos": 0.045,
+          "compound": 0.25
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.787,
+          "pos": 0.213,
+          "compound": 0.8519
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.8,
+          "pos": 0.2,
+          "compound": 0.7574
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.86,
+          "pos": 0.14,
+          "compound": 0.4767
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.91,
+          "pos": 0.09,
+          "compound": 0.6482
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.932,
+          "pos": 0.068,
+          "compound": 0.4201
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.882,
+          "pos": 0.118,
+          "compound": 0.6697
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.926,
+          "pos": 0.074,
+          "compound": 0.4201
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.872,
+          "pos": 0.128,
+          "compound": 0.4716
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.772,
+          "pos": 0.228,
+          "compound": 0.718
+        },
+        {
+          "neg": 0.022,
+          "neu": 0.978,
+          "pos": 0.0,
+          "compound": -0.1531
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.833,
+          "pos": 0.167,
+          "compound": 0.4588
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.051,
+          "neu": 0.949,
+          "pos": 0.0,
+          "compound": -0.4767
+        },
+        {
+          "neg": 0.0,
+          "neu": 0.795,
+          "pos": 0.205,
+          "compound": 0.7351
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.0,
+          "neu": 1.0,
+          "pos": 0.0,
+          "compound": 0.0
+        },
+        {
+          "neg": 0.137,
+          "neu": 0.796,
+          "pos": 0.067,
+          "compound": -0.3781
+        },
+        {
+          "neg": 0.07,
+          "neu": 0.642,
+          "pos": 0.287,
+          "compound": 0.9209
+        }
+      ]
+    },
+    "flower_mentions": {
+      "rose": 217,
+      "lily": 110,
+      "roses": 102,
+      "daisy": 95,
+      "primrose": 72,
+      "violet": 65,
+      "daisies": 48,
+      "violets": 45,
+      "cowslip": 40,
+      "thistle": 37,
+      "rue": 37,
+      "poppy": 29,
+      "honeysuckle": 27,
+      "marigold": 25,
+      "lilies": 24,
+      "anemone": 24,
+      "eglantine": 24,
+      "crocus": 22,
+      "woodbine": 21,
+      "thistles": 20,
+      "columbine": 19,
+      "daffodils": 19,
+      "lavender": 18,
+      "cowslips": 17,
+      "clover": 16,
+      "carnations": 16,
+      "primroses": 16,
+      "iris": 14,
+      "harebell": 12,
+      "hyacinth": 11,
+      "pansies": 11,
+      "daffodil": 11,
+      "marigolds": 11,
+      "mallow": 10,
+      "carnation": 7,
+      "poppies": 7,
+      "mallows": 6,
+      "snowdrop": 5,
+      "bluebell": 5,
+      "pansy": 5,
+      "orchids": 4,
+      "anemones": 3,
+      "hyacinths": 3,
+      "sunflower": 3,
+      "peony": 3,
+      "ragged robin": 3,
+      "foxglove": 2,
+      "ranunculus": 2,
+      "buttercup": 2,
+      "asphodel": 2
+    },
+    "flower_count": 50,
+    "total_flower_mentions": 1347,
+    "witch_women_cooccurrences": {
+      "act": 117,
+      "flowers": 46,
+      "one": 38,
+      "thy": 36,
+      "old": 36,
+      "flower": 35,
+      "name": 34,
+      "like": 34,
+      "plant": 32,
+      "rose": 30,
+      "iii": 27,
+      "tree": 27,
+      "yet": 25,
+      "shakespeare": 25,
+      "henry": 25,
+      "good": 25,
+      "daisy": 25,
+      "queen": 24,
+      "may": 23,
+      "english": 22,
+      "time": 21,
+      "white": 21,
+      "thou": 21,
+      "england": 19,
+      "called": 19,
+      "shall": 19,
+      "three": 19,
+      "day": 18,
+      "thee": 18,
+      "sweet": 18,
+      "garden": 18,
+      "many": 18,
+      "wheat": 17,
+      "daisies": 17,
+      "place": 16,
+      "legend": 16,
+      "says": 16,
+      "also": 16,
+      "honour": 16,
+      "worts": 16,
+      "little": 15,
+      "know": 15,
+      "given": 15,
+      "see": 15,
+      "rich": 15,
+      "would": 15,
+      "named": 15,
+      "barley": 15,
+      "rye": 15,
+      "chaucer": 15,
+      "shoes": 15,
+      "find": 15,
+      "long": 14,
+      "used": 14,
+      "though": 14,
+      "probably": 14,
+      "vetches": 14,
+      "oats": 14,
+      "said": 14,
+      "night": 13,
+      "make": 13,
+      "seen": 13,
+      "made": 13,
+      "green": 13,
+      "among": 13,
+      "cambridge": 13,
+      "love": 12,
+      "arms": 12,
+      "tell": 12,
+      "bounteous": 12,
+      "leas": 12,
+      "pease": 12,
+      "mrs": 12,
+      "part": 11,
+      "footnotes": 11,
+      "wood": 11,
+      "thus": 11,
+      "gardens": 11,
+      "great": 11,
+      "much": 11,
+      "upon": 11,
+      "dear": 11,
+      "let": 11,
+      "roses": 11,
+      "leaves": 11,
+      "plants": 10,
+      "spenser": 10,
+      "gives": 10,
+      "might": 10,
+      "sir": 10,
+      "names": 10,
+      "never": 10,
+      "account": 10,
+      "wild": 10,
+      "france": 10,
+      "forth": 10,
+      "head": 10,
+      "herb": 10,
+      "artemisia": 10,
+      "wormwood": 10
+    },
+    "word_frequencies": {
+      "act": 1029,
+      "tree": 389,
+      "shakespeare": 372,
+      "plant": 360,
+      "name": 355,
+      "flowers": 340,
+      "one": 323,
+      "time": 289,
+      "may": 280,
+      "flower": 256,
+      "many": 252,
+      "garden": 238,
+      "like": 228,
+      "rose": 217,
+      "england": 197,
+      "old": 194,
+      "though": 184,
+      "yet": 179,
+      "much": 178,
+      "plants": 175,
+      "iii": 173,
+      "english": 171,
+      "also": 161,
+      "called": 156,
+      "fruit": 156,
+      "good": 150,
+      "well": 149,
+      "says": 143,
+      "would": 141,
+      "little": 139,
+      "great": 136,
+      "still": 136,
+      "sweet": 135,
+      "must": 135,
+      "gardens": 132,
+      "used": 126,
+      "white": 125,
+      "thy": 125,
+      "henry": 124,
+      "long": 122,
+      "upon": 121,
+      "made": 120,
+      "trees": 120,
+      "even": 120,
+      "first": 119,
+      "species": 119,
+      "footnotes": 117,
+      "leaves": 117,
+      "two": 116,
+      "probably": 114,
+      "shall": 112,
+      "see": 111,
+      "lily": 110,
+      "century": 108,
+      "found": 108,
+      "wild": 107,
+      "every": 105,
+      "make": 105,
+      "common": 104,
+      "names": 103,
+      "roses": 102,
+      "thou": 102,
+      "gerard": 101,
+      "use": 100,
+      "love": 99,
+      "among": 98,
+      "day": 98,
+      "beauty": 98,
+      "place": 96,
+      "daisy": 94,
+      "almost": 94,
+      "corn": 94,
+      "oak": 92,
+      "never": 90,
+      "grown": 90,
+      "said": 89,
+      "grow": 89,
+      "original": 88,
+      "man": 88,
+      "could": 88,
+      "say": 88,
+      "early": 87,
+      "account": 85,
+      "seems": 84,
+      "given": 84,
+      "night": 83,
+      "curious": 81,
+      "find": 80,
+      "writers": 80,
+      "thee": 80,
+      "willow": 80,
+      "native": 79,
+      "give": 78,
+      "true": 77,
+      "seen": 76,
+      "word": 76,
+      "mentioned": 74,
+      "know": 73,
+      "full": 72,
+      "thus": 72
+    },
+    "clean_text": "Produced by Irma Spehar, Michael Zeug, Lisa Reigel, and\nthe Online Distributed Proofreading Team at\nhttps://www.pgdp.net (This file was produced from images\ngenerously made available by The Internet Archive/Canadian\nLibraries)\n\n\n\n\n\n\n\nTranscriber's Notes: Some typographical and punctuation errors have been\ncorrected. A complete list follows the text. Variations in spelling and\nhyphenation have been left as in the original. Words in Greek in the\noriginal are transliterated and placed between +plus signs+. Words\nitalicized in the original are surrounded by _underscores_. Words in\nbold in the original are surrounded by =equal signs=. Characters\nsuperscripted in the original are inclosed in {} brackets.\n\nThere are diacritic accents in the original. In this text, they are\nrepresented as follows:\n\n  [=a] = \"a\" with a macron\n  [=e] = \"e\" with a macron\n  [=i] = \"i\" with a macron\n  [=o] = \"o\" with a macron\n  [=u] = \"u\" with a macron\n  [=w] = \"w\" with a macron\n\n\n\n\n_THE PLANT-LORE AND GARDEN-CRAFT OF SHAKESPEARE._\n\n\n\n\nPRESS NOTICES OF FIRST EDITION.\n\n\n\"It would be hard to name a better commonplace book for summer\nlawns. . . . The lover of poetry, the lover of gardening, and the lover\nof quaint, out-of-the-way knowledge will each find something to please\nhim. . . . It is a delightful example of gardening literature.\"--_Pall\nMall Gazette._\n\n\"Mr. Ellacombe, with a double enthusiasm for Shakespeare and for his\ngarden, has produced a very readable and graceful volume on the\nPlant-Lore of Shakespeare.\"--_Saturday Review._\n\n\"Mr. Ellacombe brings to his task an enthusiastic love of horticulture,\nwedded to no inconsiderable practical and theoretical knowledge of it; a\nmind cultivated by considerable acquaintance with the Greek and Latin\nclassics, and trained for this special subject by a course of extensive\nreading among the contemporaries of his author: and a capacity for\npatient and unwearied research, which he has shown by the stores of\nlearning he has drawn from a class of books rarely dipped into by the\nstudent--Saxon and Early English herbals and books of leechcraft; the\nresult is a work which is entitled from its worth to a place in every\nShakesperian library.\"--_Spectator._\n\n\"The work has fallen into the hands of one who knows not only the\nplants themselves, but also their literary history; and it may be\nsaid that Shakespeare's flowers now for the first time find an\nhistorian.\"--_Field._\n\n\"A delightful book has been compiled, and it is as accurate as it is\ndelightful.\"--_Gardener's Chronicle._\n\n\"Mr. Ellacombe's book well deserves a place on the shelves of both the\nstudent of Shakespeare and the lover of plant lore.\"--_Journal of\nBotany._\n\n\"By patient industry, systematically bestowed, Mr. Ellacombe has\nproduced a book of considerable interest; . . . full of facts, grouped\non principles of common sense about quotations from our great\npoet.\"--_Guardian._\n\n\"Mr. Ellacombe is an old and faithful labourer in this field of\ncriticism. His 'Plant-lore and Garden-craft of Shakespeare' . . . is the\nfullest and best book on the subject.\"--_The Literary World (American)._\n\n\n\n\n                                 THE\n\n                      PLANT-LORE & GARDEN-CRAFT\n\n                                  OF\n\n                             SHAKESPEARE.\n\n\n                                  BY\n\n                    REV. HENRY N. ELLACOMBE, M.A.,\n\n                      OF ORIEL COLLEGE, OXFORD,\n     VICAR OF BITTON, GLOUCESTERSHIRE, AND HON. CANON OF BRISTOL.\n\n\n                           SECOND EDITION.\n\n\n                             PRINTED FOR\n                         W. SATCHELL AND CO.,\n                             AND SOLD BY,\n                     SIMPKIN, MARSHALL, AND CO.,\n                               LONDON.\n\n                                1884.\n\n\n\n\n     \"My Herbale booke in Folio I unfold.\n      I pipe of plants, I sing of somer flowers.\"\n\n                               CUTWODE, _Caltha Poetarum_, st. 1.\n\n\n\n\nTO THE READER.\n\n\n\"Faultes escaped in the Printing, correcte with your pennes; omitted by\nmy neglygence, overslippe with patience; committed by ignorance, remit\nwith favour.\"\n\n                  LILY, _Euphues and his England_, Address to the\n                                 gentlemen Readers.\n\n\n\n\nCONTENTS.\n\n\n     INTRODUCTION                                      1\n\n     PLANT-LORE OF SHAKESPEARE                         7\n\n     GARDEN-CRAFT OF SHAKESPEARE                     333\n\n     APPENDIX--\n\n         I. THE DAISY                                359\n\n        II. THE SEASONS OF SHAKESPEARE'S PLAYS       379\n\n       III. NAMES OF PLANTS                          391\n\n     INDEX OF PLAYS                                  421\n\n     GENERAL INDEX                                   431\n\n\n\n\nPREFACE TO THE SECOND EDITION.\n\n\nSince the publication of the First Edition I have received many kind\ncriticisms both from the public critics and from private friends. For\nthese criticisms I am very thankful, and they have enabled me to correct\nsome errors and to make some additions, which I hope will make the book\nmore acceptable and useful.\n\nFor convenience of reference I have added the line numbers to the\npassages quoted, taking both the quotations and the line numbers from\nthe Globe Shakespeare. In a few instances I have not kept exactly to the\ntext of the Globe Edition, but these are noted; and I have added the\n\"Two Noble Kinsmen,\" which is not in that Edition.\n\nIn other respects this Second Edition is substantially the same as the\nFirst.\n\n                                                         H. N. E.\n\n     BITTON VICARAGE, GLOUCESTERSHIRE,\n     _February, 1884_.\n\n\n\n\nPREFACE TO FIRST EDITION.\n\n\nThe following Notes on the \"Plant-lore and Garden-craft of Shakespeare\"\nwere published in \"The Garden\" from March to September, 1877.\n\nThey are now republished with additions and with such corrections as the\naltered form of publication required or allowed.\n\nAs the Papers appeared from week to week, I had to thank many\ncorrespondents (mostly complete strangers to myself) for useful\nsuggestions and inquiries; and I would again invite any further\nsuggestions or remarks, especially in the way of correction of any\nmistakes or omissions that I may have made, and I should feel thankful\nto any one that would kindly do me this favour.\n\nIn republishing the Papers, I have been very doubtful whether I ought\nnot to have rejected the cultural remarks on several of the plants,\nwhich I had added with a special reference to the horticultural\ncharacter of \"The Garden\" newspaper. But I decided to retain them, on\nfinding that they interested some readers, by whom the literary and\nShakespearean notices were less valued.\n\nThe weekly preparation of the Papers was a very pleasant study to\nmyself, and introduced me to much literary and horticultural information\nof which I was previously ignorant. In republishing them I hope that\nsome of my readers may meet with equal pleasure, and with some little\ninformation that may be new to them.\n\n                                                         H. N. E.\n\n     BITTON VICARAGE, GLOUCESTERSHIRE,\n     _May, 1878_.\n\n\n\n\nINTRODUCTION.\n\n\nAll the commentators on Shakespeare are agreed upon one point, that he\nwas the most wonderfully many-sided writer that the world has yet seen.\nEvery art and science are more or less noticed by him, so far as they\nwere known in his day; every business and profession are more or less\naccurately described; and so it has come to pass that, though the main\ncircumstances of his life are pretty well known, yet the students of\nevery art and science, and the members of every business and profession,\nhave delighted to claim him as their fellow-labourer. Books have been\nwritten at various times by various writers, which have proved (to the\ncomplete satisfaction of the writers) that he was a soldier,[1:1] a\nsailor, a lawyer,[1:2] an astronomer, a physician,[1:3] a divine,[1:4] a\nprinter,[1:5] an actor, a courtier, a sportsman, an angler,[2:1] and I\nknow not what else besides.\n\nI also propose to claim him as a fellow-labourer. A lover of flowers and\ngardening myself, I claim Shakespeare as equally a lover of flowers and\ngardening; and this I propose to prove by showing how, in all his\nwritings, he exhibits his strong love for flowers, and a very fair,\nthough not perhaps a very deep, knowledge of plants; but I do not intend\nto go further. That he was a lover of plants I shall have no difficulty\nin showing; but I do not, therefore, believe that he was a professed\ngardener, and I am quite sure he can in no sense be claimed as a\nbotanist, in the scientific sense of the term. His knowledge of plants\nwas simply the knowledge that every man may have who goes through the\nworld with his eyes open to the many beauties of Nature that surround\nhim, and who does not content himself with simply looking, and then\npassing on, but tries to find out something of the inner meaning of the\nbeauties he sees, and to carry away with him some of the lessons which\nthey were doubtless meant to teach. But Shakespeare was able to go\nfurther than this. He had the great gift of being able to describe what\nhe saw in a way that few others have arrived at; he could communicate to\nothers the pleasure that he felt himself, not by long descriptions, but\nby a few simple words, a few natural touches, and a few well-chosen\nepithets, which bring the plants and flowers before us in the freshest,\nand often in a most touching way.\n\nFor this reason the study of the Plant-lore of Shakespeare is a very\npleasant study, and there are other things which add to this pleasure.\nOne especial pleasure arises from the thoroughly English character of\nhis descriptions. It has often been observed that wherever the scenes of\nhis plays are laid, and whatever foreign characters he introduces, yet\nthey really are all Englishmen of the time of Elizabeth, and the scenes\nare all drawn from the England of his day. This is certainly true of the\nplants and flowers we meet with in the plays; the"
+  }
+}
